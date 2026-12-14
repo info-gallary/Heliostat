@@ -1,0 +1,235 @@
+{
+ "stage5b_method": "l3",
+ "stage5c_Walker2d-v5": {
+  "table": {
+   "single": {
+    "seeds": [
+     10
+    ],
+    "reward_last2": 1.3956,
+    "overestimate": 14.624,
+    "minutes": 14.2
+   }
+  },
+  "tests": {
+   "Q1_reward_vs_single": null,
+   "Q2_overestimate_single_minus_new": null,
+   "Q3_reward_vs_pets": null
+  }
+ },
+ "stage8_Ant-v5": {
+  "table": {
+   "single": {
+    "seeds": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "reward_last2": 0.4286,
+    "overestimate": 24.274,
+    "minutes": 7.4
+   },
+   "l3": {
+    "seeds": [
+     10
+    ],
+    "reward_last2": 0.5843,
+    "overestimate": 35.11,
+    "minutes": 243.7
+   }
+  },
+  "tests": {
+   "Q1_reward_vs_single": {
+    "seeds": [
+     10
+    ],
+    "mean_diff": 0.02454751238330477,
+    "ci95": [
+     0.02454751238330477,
+     0.02454751238330477
+    ],
+    "n_positive": 1,
+    "diffs": [
+     0.0245
+    ]
+   },
+   "Q2_overestimate_single_minus_new": {
+    "seeds": [
+     10
+    ],
+    "mean_diff": -15.256094861251924,
+    "ci95": [
+     -15.256094861251924,
+     -15.256094861251924
+    ],
+    "n_positive": 0,
+    "diffs": [
+     -15.2561
+    ]
+   },
+   "Q3_reward_vs_pets": null
+  }
+ },
+ "stage7": {
+  "Hopper-v5": {
+   "table": {
+    "single": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "reward_last2": 2.1028,
+     "overestimate": 5.531,
+     "minutes": 7.8
+    },
+    "l3": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "reward_last2": 2.4678,
+     "overestimate": 7.147,
+     "minutes": 42.9
+    },
+    "ss": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "reward_last2": 2.1388,
+     "overestimate": 4.961,
+     "minutes": 22.1
+    },
+    "ss_l3": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "reward_last2": 2.5251,
+     "overestimate": 4.946,
+     "minutes": 33.4
+    }
+   },
+   "tests": {
+    "S1_l3_minus_ss_reward": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "mean_diff": 0.32905602089162034,
+     "ci95": [
+      0.18793391327338274,
+      0.4548679511043163
+     ],
+     "n_positive": 5,
+     "diffs": [
+      0.5127,
+      0.416,
+      0.1067,
+      0.4164,
+      0.1934
+     ]
+    },
+    "S2_ss_l3_minus_ss_reward": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "mean_diff": 0.3863626728620491,
+     "ci95": [
+      0.23205720450765668,
+      0.5597071437392547
+     ],
+     "n_positive": 5,
+     "diffs": [
+      0.6878,
+      0.3617,
+      0.2521,
+      0.483,
+      0.1471
+     ]
+    },
+    "S3_single_minus_ss_overestimate": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "mean_diff": 0.5701304257735613,
+     "ci95": [
+      -0.5510010305737546,
+      1.3819514814862972
+     ],
+     "n_positive": 4,
+     "diffs": [
+      0.839,
+      0.8524,
+      -1.5069,
+      1.7395,
+      0.9267
+     ]
+    },
+    "S3_ss_minus_ss_l3_overestimate": {
+     "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "mean_diff": 0.014456654323696316,
+     "ci95": [
+      -2.251057259592911,
+      2.118955910380295
+     ],
+     "n_positive": 3,
+     "diffs": [
+      1.2156,
+      -2.478,
+      3.498,
+      1.1677,
+      -3.3309
+     ]
+    }
+   },
+   "complete": true
+  },
+  "verdict_on_complete_envs": {
+   "envs": [
+    "Hopper-v5"
+   ],
+   "S1_favours_cone": {
+    "Hopper-v5": true
+   },
+   "S2": true,
+   "S3_ss_less_over_than_single": {
+    "Hopper-v5": true
+   },
+   "S3_ss_l3_less_over_than_ss": {
+    "Hopper-v5": false
+   }
+  }
+ }
+}

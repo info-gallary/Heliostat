@@ -1,0 +1,109 @@
+{
+ "env": "Hopper-v5",
+ "method": "mbpo",
+ "seed": 10,
+ "cfg": {
+  "total": 5600,
+  "warmup": 5000,
+  "retrain": 200,
+  "epochs": 1,
+  "rollout_every": 100,
+  "rollouts": 2000,
+  "k_start": 1,
+  "k_end": 3,
+  "updates_per_step": 2,
+  "batch": 256,
+  "real_frac": 0.05,
+  "eval_every": 300,
+  "model_capacity": 50000,
+  "gamma": 0.99,
+  "tau": 0.005,
+  "lr": 0.0003
+ },
+ "evals": [
+  {
+   "step": 5100,
+   "returns": [
+    121.54489635118051,
+    126.75302751223269,
+    125.20258157292463,
+    127.82526033337089,
+    126.61719315219563
+   ],
+   "mus": [
+    0.45,
+    0.7,
+    0.9,
+    1.1,
+    1.35
+   ],
+   "mu_hat": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "seconds": 22
+  },
+  {
+   "step": 5400,
+   "returns": [
+    72.70589889643092,
+    74.31580046520419,
+    74.14576155963982,
+    70.22991261593758,
+    74.75524786956886
+   ],
+   "mus": [
+    0.45,
+    0.7,
+    0.9,
+    1.1,
+    1.35
+   ],
+   "mu_hat": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "seconds": 43
+  },
+  {
+   "step": 5600,
+   "returns": [
+    65.01827315568403,
+    62.83282167851235,
+    61.176032759619005,
+    62.97369591562038,
+    62.85842344812562
+   ],
+   "mus": [
+    0.45,
+    0.7,
+    0.9,
+    1.1,
+    1.35
+   ],
+   "mu_hat": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "seconds": 57
+  }
+ ],
+ "score_last10": 68.10118683643427,
+ "rho_mu_eval": null,
+ "total_seconds": 57,
+ "log": [
+  "warm-up done, 5000 steps, 14s",
+  "step 5100: eval return 125.6 (per mu [122, 127, 125, 128, 127]), mu_hat [nan, nan, nan, nan, nan], 22s",
+  "step 5400: eval return 73.2 (per mu [73, 74, 74, 70, 75]), mu_hat [nan, nan, nan, nan, nan], 43s",
+  "done: score (last 10 eval episodes) 68.1, rho(mu_hat, mu) None, 1 min"
+ ]
+}

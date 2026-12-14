@@ -1,0 +1,50 @@
+{
+ "env": "Ant-v5",
+ "method": "pets",
+ "seed": 13,
+ "log": [
+  {
+   "iter": 0,
+   "reward_per_step": 0.6812835674201813,
+   "falls": 10,
+   "overestimate_mean": 9.917413787202912,
+   "seconds": 270
+  },
+  {
+   "iter": 1,
+   "reward_per_step": 0.6683980962246148,
+   "falls": 0,
+   "overestimate_mean": 9.413095762583843,
+   "seconds": 266
+  },
+  {
+   "iter": 2,
+   "reward_per_step": 0.8950003337365482,
+   "falls": 2,
+   "overestimate_mean": 10.833778930675265,
+   "seconds": 267
+  },
+  {
+   "iter": 3,
+   "reward_per_step": 0.9152783256000947,
+   "falls": 1,
+   "overestimate_mean": 5.763604021823319,
+   "seconds": 265
+  },
+  {
+   "iter": 4,
+   "reward_per_step": 0.7317988530385452,
+   "falls": 1,
+   "overestimate_mean": 12.380615193589527,
+   "seconds": 264
+  },
+  {
+   "iter": 5,
+   "reward_per_step": 0.7240753349084068,
+   "falls": 2,
+   "overestimate_mean": 11.59320494918401,
+   "seconds": 269
+  }
+ ],
+ "total_seconds": 1603
+}

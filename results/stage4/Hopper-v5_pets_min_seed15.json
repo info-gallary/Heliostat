@@ -1,0 +1,50 @@
+{
+ "env": "Hopper-v5",
+ "method": "pets_min",
+ "seed": 15,
+ "log": [
+  {
+   "iter": 0,
+   "reward_per_step": 1.9281806067411602,
+   "falls": 5,
+   "overestimate_mean": 5.642309791300407,
+   "seconds": 67
+  },
+  {
+   "iter": 1,
+   "reward_per_step": 1.9651574264117966,
+   "falls": 4,
+   "overestimate_mean": -1.4974516604890453,
+   "seconds": 66
+  },
+  {
+   "iter": 2,
+   "reward_per_step": 1.9951498130443934,
+   "falls": 4,
+   "overestimate_mean": -0.5424174248875147,
+   "seconds": 68
+  },
+  {
+   "iter": 3,
+   "reward_per_step": 1.9430105868283356,
+   "falls": 5,
+   "overestimate_mean": 0.10656914080628516,
+   "seconds": 65
+  },
+  {
+   "iter": 4,
+   "reward_per_step": 1.9571748584653346,
+   "falls": 4,
+   "overestimate_mean": 0.3667489242655291,
+   "seconds": 67
+  },
+  {
+   "iter": 5,
+   "reward_per_step": 2.0413788182948,
+   "falls": 4,
+   "overestimate_mean": -0.1806014401804017,
+   "seconds": 67
+  }
+ ],
+ "total_seconds": 400
+}

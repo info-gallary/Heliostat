@@ -1,0 +1,309 @@
+{
+  "table": {
+    "HalfCheetah-v5 single": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        0.1343,
+        0.1414
+      ],
+      "overestimate": 24.251,
+      "minutes_per_run": 6.1
+    },
+    "HalfCheetah-v5 newton": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        0.1474,
+        0.2348
+      ],
+      "overestimate": 28.071,
+      "minutes_per_run": 17.6
+    },
+    "HalfCheetah-v5 newton_train": null,
+    "HalfCheetah-v5 l3": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        0.278,
+        0.1225
+      ],
+      "overestimate": 21.251,
+      "minutes_per_run": 191.4
+    },
+    "HalfCheetah-v5 pets": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        0.5147,
+        0.21
+      ],
+      "overestimate": 14.057,
+      "minutes_per_run": 18.0
+    },
+    "Hopper-v5 single": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        2.1028,
+        0.1607
+      ],
+      "overestimate": 5.531,
+      "minutes_per_run": 7.8
+    },
+    "Hopper-v5 newton": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        2.0577,
+        0.102
+      ],
+      "overestimate": 4.843,
+      "minutes_per_run": 40.9
+    },
+    "Hopper-v5 newton_train": {
+      "n_seeds": 2,
+      "reward_per_step_last2": [
+        2.067,
+        0.1121
+      ],
+      "overestimate": 6.046,
+      "minutes_per_run": 230.5
+    },
+    "Hopper-v5 l3": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        2.4678,
+        0.0545
+      ],
+      "overestimate": 7.147,
+      "minutes_per_run": 42.9
+    },
+    "Hopper-v5 pets": {
+      "n_seeds": 5,
+      "reward_per_step_last2": [
+        2.1109,
+        0.1873
+      ],
+      "overestimate": 2.165,
+      "minutes_per_run": 66.2
+    }
+  },
+  "l3": {
+    "tests": {
+      "HalfCheetah-v5": {
+        "l3_minus_single_reward": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": 0.14368913032022818,
+          "ci95": [
+            -0.019474472541877275,
+            0.30086194763197294
+          ],
+          "n_positive": 4,
+          "diffs": [
+            0.1074,
+            -0.1393,
+            0.2262,
+            0.0943,
+            0.4298
+          ]
+        },
+        "single_minus_l3_overestimate": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": 2.999185615395055,
+          "ci95": [
+            -0.11150246938467315,
+            6.08320050870537
+          ],
+          "n_positive": 4,
+          "diffs": [
+            0.6067,
+            -2.2666,
+            8.11,
+            5.6459,
+            2.9
+          ]
+        },
+        "l3_minus_pets_reward": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": -0.23663972741341466,
+          "ci95": [
+            -0.3605707646860124,
+            -0.13742854988662118
+          ],
+          "n_positive": 0,
+          "diffs": [
+            -0.474,
+            -0.1589,
+            -0.0812,
+            -0.2472,
+            -0.2218
+          ]
+        }
+      },
+      "Hopper-v5": {
+        "l3_minus_single_reward": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": 0.3649745843252831,
+          "ci95": [
+            0.1940541819888586,
+            0.5059462747798172
+          ],
+          "n_positive": 5,
+          "diffs": [
+            0.5277,
+            0.4946,
+            0.0791,
+            0.4851,
+            0.2383
+          ]
+        },
+        "single_minus_l3_overestimate": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": -1.6164308992361023,
+          "ci95": [
+            -2.912438374150154,
+            -0.14278478069827044
+          ],
+          "n_positive": 1,
+          "diffs": [
+            -2.5612,
+            -3.7484,
+            -0.7558,
+            0.8677,
+            -1.8845
+          ]
+        },
+        "l3_minus_pets_reward": {
+          "seeds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "mean_diff": 0.3568732952580576,
+          "ci95": [
+            0.11821368536300669,
+            0.5101454024553527
+          ],
+          "n_positive": 4,
+          "diffs": [
+            0.5233,
+            0.466,
+            -0.1041,
+            0.3801,
+            0.5191
+          ]
+        }
+      }
+    },
+    "verdict": {
+      "Q1": true,
+      "Q2_per_env": {
+        "HalfCheetah-v5": true,
+        "Hopper-v5": false
+      },
+      "Q3_per_env": {
+        "HalfCheetah-v5": false,
+        "Hopper-v5": true
+      },
+      "kill": false
+    }
+  },
+  "newton_train": {
+    "tests": {
+      "HalfCheetah-v5": {
+        "newton_train_minus_single_reward": null,
+        "single_minus_newton_train_overestimate": null,
+        "newton_train_minus_pets_reward": null
+      },
+      "Hopper-v5": {
+        "newton_train_minus_single_reward": {
+          "seeds": [
+            11,
+            12
+          ],
+          "mean_diff": -0.07647835203322728,
+          "ci95": [
+            -0.11765252697360484,
+            -0.03530417709284972
+          ],
+          "n_positive": 0,
+          "diffs": [
+            -0.0353,
+            -0.1177
+          ]
+        },
+        "single_minus_newton_train_overestimate": {
+          "seeds": [
+            11,
+            12
+          ],
+          "mean_diff": -0.4196449987280153,
+          "ci95": [
+            -0.487054538562508,
+            -0.3522354588935226
+          ],
+          "n_positive": 0,
+          "diffs": [
+            -0.4871,
+            -0.3522
+          ]
+        },
+        "newton_train_minus_pets_reward": {
+          "seeds": [
+            11,
+            12
+          ],
+          "mean_diff": -0.1824156118680138,
+          "ci95": [
+            -0.3008800290817999,
+            -0.06395119465422772
+          ],
+          "n_positive": 0,
+          "diffs": [
+            -0.064,
+            -0.3009
+          ]
+        }
+      }
+    },
+    "verdict": {
+      "P5": false,
+      "beats_single_reward": false,
+      "less_overestimation_per_env": {
+        "HalfCheetah-v5": false,
+        "Hopper-v5": false
+      },
+      "matches_pets_per_env": {
+        "HalfCheetah-v5": false,
+        "Hopper-v5": false
+      }
+    }
+  }
+}

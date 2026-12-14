@@ -1,0 +1,32 @@
+{
+ "env": "Ant-v5",
+ "n": 20000,
+ "rule": "cheapest with median residual <= 2% of v'=v median",
+ "grid": [
+  {
+   "K": 6,
+   "slots": [
+    0,
+    2,
+    4
+   ],
+   "rk4": false,
+   "limit_end": true,
+   "fista_iters": 50,
+   "limit_margin": 0.05,
+   "slot_config": true,
+   "margin": 0.1,
+   "columns": 96,
+   "resid_median": 0.5467486381530762,
+   "resid_p90": 1.6254675388336182,
+   "resid_p99": 2.5359010696411133,
+   "base_median": 6.905838966369629,
+   "ms_per_call": 52.2,
+   "ratio": 0.07917193563528743,
+   "q_resid_median": NaN,
+   "q_base_median": 0.31809866428375244,
+   "q_ratio": NaN
+  }
+ ],
+ "chosen": null
+}

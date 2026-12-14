@@ -1,0 +1,73 @@
+[
+  {
+    "env": "Hopper-v5",
+    "mean_overestimate_plan": 2.107920945148871,
+    "mean_overestimate_rand": -0.17826434056791654,
+    "model_mom_plan_mean": 0.08608943861604543,
+    "real_mom_plan_mean": 1.2938144743268573e-06,
+    "model_mom_rand_mean": 0.11725242341519289,
+    "M1b_pooled_p": 1.6552548332466822e-69,
+    "M1b_median_diff_per_seed": {
+      "3": 0.07420874975908917,
+      "4": 0.05413769160268539,
+      "5": 0.01592664229713143
+    },
+    "M2_rho_momentum": [
+      0.08447181918731488,
+      [
+        -0.008666550733125267,
+        0.1779406396068815
+      ]
+    ],
+    "rho_disagreement": [
+      0.1947700153251786,
+      [
+        0.0945760376106649,
+        0.29952992251709937
+      ]
+    ],
+    "M3_partial_rho_momentum_given_disagreement": 0.09979143792909738,
+    "rho_energy": 0.33609232638185876,
+    "verdict": {
+      "M1b": true,
+      "M2": false
+    }
+  },
+  {
+    "env": "HalfCheetah-v5",
+    "mean_overestimate_plan": 14.463027676538461,
+    "mean_overestimate_rand": 0.35896933943781045,
+    "model_mom_plan_mean": 1.3637577931798668,
+    "real_mom_plan_mean": 0.1061239987435688,
+    "model_mom_rand_mean": 0.9344968842449851,
+    "M1b_pooled_p": 9.541736652177673e-75,
+    "M1b_median_diff_per_seed": {
+      "3": 1.8040284983938786,
+      "4": 1.1503427030280458,
+      "5": 0.4477187426019529
+    },
+    "M2_rho_momentum": [
+      0.5940744359722807,
+      [
+        0.5305629474662203,
+        0.6562691405484081
+      ]
+    ],
+    "rho_disagreement": [
+      0.7527112068043136,
+      [
+        0.6988250359313796,
+        0.8002901375210414
+      ]
+    ],
+    "M3_partial_rho_momentum_given_disagreement": -0.04630415124109114,
+    "rho_energy": 0.07683297201467663,
+    "verdict": {
+      "M1b": true,
+      "M2": true
+    }
+  },
+  {
+    "kill_criterion_met": false
+  }
+]

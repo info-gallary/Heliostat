@@ -1,0 +1,38 @@
+{
+  "HalfCheetah-v5": {
+    "median_abs_dE": 12.205591353463944,
+    "exact_frac_positive": 0.0,
+    "exact_p99": -2.2809650805750263,
+    "exact_p999": -0.9071795941186571,
+    "exact_median": -14.114040928549315,
+    "est_frac_positive": 0.0418,
+    "est_p99": 3.719451900108842,
+    "est_p999": 8.191855504639056,
+    "est_median": -12.118943535263597,
+    "work_est_vs_exact_rmse": 7.320208221213788
+  },
+  "Hopper-v5": {
+    "median_abs_dE": 4.804429183363425,
+    "exact_frac_positive": 0.0633,
+    "exact_p99": 1.323126333291491,
+    "exact_p999": 3.142956031738947,
+    "exact_median": -0.7090529009269879,
+    "est_frac_positive": 0.1105,
+    "est_p99": 1.4225426296552812,
+    "est_p999": 3.119219059028681,
+    "est_median": -0.31992081032806574,
+    "work_est_vs_exact_rmse": 0.8068249079385383
+  },
+  "Walker2d-v5": {
+    "median_abs_dE": 8.687417336207588,
+    "exact_frac_positive": 0.29485,
+    "exact_p99": 110.33932197331436,
+    "exact_p999": 200.3703998968968,
+    "exact_median": -7.075605412181011,
+    "est_frac_positive": 0.4256,
+    "est_p99": 153.42804018865314,
+    "est_p999": 238.84142003209192,
+    "est_median": -1.105500474822421,
+    "work_est_vs_exact_rmse": 19.04582308196343
+  }
+}

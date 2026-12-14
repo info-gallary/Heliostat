@@ -1,0 +1,50 @@
+{
+ "env": "Walker2d-v5",
+ "method": "single",
+ "seed": 10,
+ "log": [
+  {
+   "iter": 0,
+   "reward_per_step": 0.9301890885913793,
+   "falls": 4,
+   "overestimate_mean": 20.97671178512571,
+   "seconds": 130
+  },
+  {
+   "iter": 1,
+   "reward_per_step": -0.15577814858828445,
+   "falls": 3,
+   "overestimate_mean": 13.613236677987175,
+   "seconds": 147
+  },
+  {
+   "iter": 2,
+   "reward_per_step": 1.1790238186724193,
+   "falls": 7,
+   "overestimate_mean": 14.42788482673165,
+   "seconds": 148
+  },
+  {
+   "iter": 3,
+   "reward_per_step": 0.902158417059583,
+   "falls": 2,
+   "overestimate_mean": 13.020129598965235,
+   "seconds": 168
+  },
+  {
+   "iter": 4,
+   "reward_per_step": 1.574595386791042,
+   "falls": 3,
+   "overestimate_mean": 12.004032432732357,
+   "seconds": 136
+  },
+  {
+   "iter": 5,
+   "reward_per_step": 1.2165751488393093,
+   "falls": 4,
+   "overestimate_mean": 13.701871295878142,
+   "seconds": 124
+  }
+ ],
+ "total_seconds": 852
+}

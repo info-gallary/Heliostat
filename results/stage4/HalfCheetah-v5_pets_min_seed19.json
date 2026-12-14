@@ -1,0 +1,50 @@
+{
+ "env": "HalfCheetah-v5",
+ "method": "pets_min",
+ "seed": 19,
+ "log": [
+  {
+   "iter": 0,
+   "reward_per_step": 0.1661228473815573,
+   "falls": 0,
+   "overestimate_mean": 18.10476680390088,
+   "seconds": 64
+  },
+  {
+   "iter": 1,
+   "reward_per_step": 0.39680556442393117,
+   "falls": 0,
+   "overestimate_mean": 11.111170044442204,
+   "seconds": 62
+  },
+  {
+   "iter": 2,
+   "reward_per_step": 0.3704856860431223,
+   "falls": 0,
+   "overestimate_mean": 8.151707053643694,
+   "seconds": 62
+  },
+  {
+   "iter": 3,
+   "reward_per_step": 0.314031589813459,
+   "falls": 0,
+   "overestimate_mean": 6.840187962445263,
+   "seconds": 62
+  },
+  {
+   "iter": 4,
+   "reward_per_step": 0.5986905482146185,
+   "falls": 0,
+   "overestimate_mean": 5.323428897139584,
+   "seconds": 64
+  },
+  {
+   "iter": 5,
+   "reward_per_step": 1.004829686379671,
+   "falls": 0,
+   "overestimate_mean": 1.3525958229526398,
+   "seconds": 64
+  }
+ ],
+ "total_seconds": 379
+}

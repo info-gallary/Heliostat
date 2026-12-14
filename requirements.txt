@@ -1,0 +1,5 @@
+-r requirements-analysis.txt
+gymnasium[mujoco]==1.2.0
+mujoco==3.17.0
+Pillow==10.4.0
+# Install PyTorch separately for your CUDA driver; see docs/REPRODUCIBILITY.md.

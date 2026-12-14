@@ -1,0 +1,119 @@
+{
+ "env": "Walker2d-v5",
+ "n": 20000,
+ "rule": "cheapest with median residual <= 2% of v'=v median",
+ "grid": [
+  {
+   "K": 4,
+   "slots": [
+    0
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 14,
+   "resid_median": 0.037764646112918854,
+   "resid_p90": 0.1577930748462677,
+   "resid_p99": 0.5127893090248108,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 18.0,
+   "ratio": 0.047714471285531274,
+   "q_resid_median": 0.0815773457288742,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.3376752689960122
+  },
+  {
+   "K": 4,
+   "slots": [
+    0,
+    2
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 28,
+   "resid_median": 0.03793911635875702,
+   "resid_p90": 0.15797384083271027,
+   "resid_p99": 0.5128291249275208,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 16.9,
+   "ratio": 0.047934909086281036,
+   "q_resid_median": 0.04104454815387726,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.16989678586434623
+  },
+  {
+   "K": 6,
+   "slots": [
+    0
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 18,
+   "resid_median": 0.03774368017911911,
+   "resid_p90": 0.1577930748462677,
+   "resid_p99": 0.5127893090248108,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 16.7,
+   "ratio": 0.047687981471664864,
+   "q_resid_median": 0.08159308135509491,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.3377404038906257
+  },
+  {
+   "K": 6,
+   "slots": [
+    0,
+    2
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 36,
+   "resid_median": 0.03792257234454155,
+   "resid_p90": 0.15797384083271027,
+   "resid_p99": 0.5128291249275208,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 17.2,
+   "ratio": 0.04791400623209113,
+   "q_resid_median": 0.041040901094675064,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.16988168949554258
+  },
+  {
+   "K": 8,
+   "slots": [
+    0
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 22,
+   "resid_median": 0.03774380683898926,
+   "resid_p90": 0.1577928066253662,
+   "resid_p99": 0.5127893090248108,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 16.2,
+   "ratio": 0.04768814150252333,
+   "q_resid_median": 0.08159306645393372,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.33774034220985427
+  },
+  {
+   "K": 8,
+   "slots": [
+    0,
+    2
+   ],
+   "rk4": true,
+   "limit_end": true,
+   "columns": 44,
+   "resid_median": 0.03792257234454155,
+   "resid_p90": 0.15797384083271027,
+   "resid_p99": 0.5128291249275208,
+   "base_median": 0.791471540927887,
+   "ms_per_call": 18.2,
+   "ratio": 0.04791400623209113,
+   "q_resid_median": 0.041040875017642975,
+   "q_base_median": 0.24158519506454468,
+   "q_ratio": 0.1698815815541926
+  }
+ ],
+ "chosen": null
+}

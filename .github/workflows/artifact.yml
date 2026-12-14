@@ -1,0 +1,13 @@
+name: Research artifact
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  cpu-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/verify_artifact.py
+      - run: python -m pip install -r requirements-analysis.txt
+      - run: python scripts/reproduce_analysis.py

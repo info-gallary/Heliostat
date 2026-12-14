@@ -1,0 +1,68 @@
+{
+ "env": "HalfCheetah-v5",
+ "method": "l3m12_agree",
+ "seed": 10,
+ "log": [
+  {
+   "iter": 0,
+   "reward_per_step": -0.22072140592582468,
+   "falls": 0,
+   "overestimate_mean": 14.525263355280515,
+   "seconds": 171,
+   "over_raw_mean": 27.60707123687422,
+   "over_l3_mean": 14.598438198845145,
+   "gain_pos_share": 0.0625
+  },
+  {
+   "iter": 1,
+   "reward_per_step": 0.052068540134565876,
+   "falls": 0,
+   "overestimate_mean": 9.69073571329358,
+   "seconds": 169,
+   "over_raw_mean": 20.33373548155072,
+   "over_l3_mean": 9.69073571329358,
+   "gain_pos_share": 0.0
+  },
+  {
+   "iter": 2,
+   "reward_per_step": 0.5199325918193977,
+   "falls": 0,
+   "overestimate_mean": 9.549840293000779,
+   "seconds": 171,
+   "over_raw_mean": 12.210625222991547,
+   "over_l3_mean": 9.615974268983445,
+   "gain_pos_share": 0.0625
+  },
+  {
+   "iter": 3,
+   "reward_per_step": 0.2676187703948004,
+   "falls": 0,
+   "overestimate_mean": 10.474146399330209,
+   "seconds": 170,
+   "over_raw_mean": 12.805418867301057,
+   "over_l3_mean": 10.81909790230901,
+   "gain_pos_share": 0.3125
+  },
+  {
+   "iter": 4,
+   "reward_per_step": 0.2944347841142283,
+   "falls": 0,
+   "overestimate_mean": 15.259946621598955,
+   "seconds": 171,
+   "over_raw_mean": 19.14316192978835,
+   "over_l3_mean": 15.268944896402116,
+   "gain_pos_share": 0.0625
+  },
+  {
+   "iter": 5,
+   "reward_per_step": 0.19848143447952843,
+   "falls": 0,
+   "overestimate_mean": 11.22752805045238,
+   "seconds": 171,
+   "over_raw_mean": 17.9432260542213,
+   "over_l3_mean": 11.22752805045238,
+   "gain_pos_share": 0.0
+  }
+ ],
+ "total_seconds": 1023
+}

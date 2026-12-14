@@ -1,0 +1,26 @@
+[
+  {
+    "env": "Hopper-v5",
+    "fit": {
+      "mass_rel_err_median": 0.004118395037949085,
+      "jac_rel_err_median": 0.0023880854714661837,
+      "fit_seconds": 134
+    },
+    "tolerance_p999": 0.017280427739024162,
+    "real_violation_median": 0.0,
+    "real_frac_changed": 0.0009999999310821295,
+    "real_violation_after_projection_max": 0.01728055253624916
+  },
+  {
+    "env": "HalfCheetah-v5",
+    "fit": {
+      "mass_rel_err_median": 0.003821308258920908,
+      "jac_rel_err_median": 0.0018522815080359578,
+      "fit_seconds": 173
+    },
+    "tolerance_p999": 0.09702802449464798,
+    "real_violation_median": 0.0,
+    "real_frac_changed": 0.0009999999310821295,
+    "real_violation_after_projection_max": 0.09702811390161514
+  }
+]

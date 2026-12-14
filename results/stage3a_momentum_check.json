@@ -1,0 +1,29 @@
+{
+  "HalfCheetah-v5": {
+    "mu": 0.4,
+    "mass": 14.000000000000002,
+    "frac_violating": 0.1231,
+    "violation_p99_mps": 0.047541876861692464,
+    "violation_p999_mps": 0.09243428278237738,
+    "median_abs_dvx_mps": 0.09111669782433757,
+    "p99_abs_dvx_mps": 0.38520378371022296
+  },
+  "Hopper-v5": {
+    "mu": 2.0,
+    "mass": 15.820013405927003,
+    "frac_violating": 0.0171,
+    "violation_p99_mps": 2.5430081424714612e-06,
+    "violation_p999_mps": 2.1553472045431333e-05,
+    "median_abs_dvx_mps": 1.3285351200230389e-09,
+    "p99_abs_dvx_mps": 0.10244166537216816
+  },
+  "Walker2d-v5": {
+    "mu": 1.9,
+    "mass": 23.677136632555076,
+    "frac_violating": 0.0994,
+    "violation_p99_mps": 9.072472973820508e-05,
+    "violation_p999_mps": 0.000504222610690633,
+    "median_abs_dvx_mps": 0.003850453567703846,
+    "p99_abs_dvx_mps": 0.18107990681828687
+  }
+}
