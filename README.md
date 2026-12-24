@@ -3,8 +3,8 @@
 **Corrector, Critic, or Just a Second Opinion?**  
 Pre-Registered Tests of Action-Coupled Physics in Model-Based Planning
 
-Research code and recorded results for an intended ICML 2027 submission. This is
-a research artifact, not an accepted conference paper or a robot safety system.
+Research code and recorded results for the paper of the same title. This is a
+research artifact, not an accepted conference paper or a robot safety system.
 
 Heliostat projects learned robot velocities onto an action-coupled contact set.
 The experiments compare using that projection as a corrector, critic, or pessimistic
@@ -14,9 +14,8 @@ limitations are part of the reported result.
 
 ## Start here
 
-- [Paper source](paper/main.tex) and [anonymous draft PDF](paper/Heliostat_ICML2027_submission.pdf)
+- [Paper source](paper/main.tex) and [preprint PDF](paper/Heliostat_named_preprint.pdf)
 - [Reproduction instructions](docs/REPRODUCIBILITY.md)
-- [Submission readiness and assessment](docs/ICML2027_READINESS.md)
 - [Original dated research log](RESEARCH_NOTES.md)
 - [Code map](code/README.md) and [recorded result inventory](results/README.md)
 
