@@ -9,3 +9,5 @@
 *.png binary
 *.pt binary
 *.npz binary
+# Recorded evidence is stored byte for byte, so its checksums hold on every system
+results/** -text

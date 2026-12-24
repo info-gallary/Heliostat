@@ -14,7 +14,6 @@ limitations are part of the reported result.
 
 ## Start here
 
-- [Paper source](paper/main.tex) and [preprint PDF](paper/Heliostat_named_preprint.pdf)
 - [Reproduction instructions](docs/REPRODUCIBILITY.md)
 - [Original dated research log](RESEARCH_NOTES.md)
 - [Code map](code/README.md) and [recorded result inventory](results/README.md)
@@ -26,15 +25,15 @@ code/          active physics, planning, analysis, and visualization scripts
 baselines/     adapter for the separately installed TD-MPC2 baseline
 results/       per-run JSON, derived statistics, small calibration artifacts
 figures/       paper figures (PDF and PNG)
-paper/         LaTeX source, generated tables, bibliography, styles, draft PDFs
-docs/          reproduction, submission assessment, historical outline
+docs/          reproduction guide
 scripts/       artifact verification, reproduction checks, supplement packaging
 .github/       CPU artifact checks
 ```
 
 Superseded files remain in the local ignored `archive/`, with a move manifest.
-Downloaded tools, virtual environments, old release copies, checkpoints, videos,
-and machine-specific queue logs are excluded from Git. Nothing in the original
+The paper itself (source, generated tables, PDFs), downloaded tools, virtual
+environments, old release copies, checkpoints, videos, and machine-specific queue
+logs are excluded from Git. Nothing in the original
 research log was rewritten. Its historical commands refer to the old flat layout:
 prepend `code/` to Python script paths and run from the repository root.
 
@@ -57,10 +56,9 @@ This command runs an experiment and may overwrite the corresponding recorded run
 use a separate checkout for new experiments. The reproduction check uses a temporary
 directory and does not overwrite the supplied results.
 
-## Submission and reuse
+## Reuse
 
-This public repository identifies the authors and must not be linked as the anonymous
-review artifact. Generate and inspect a separate code supplement using
-`python scripts/build_supplement.py`; see the submission checklist before uploading.
-The author-named preprint is not the review PDF. No new software license has been
-selected on the authors' behalf. Third-party style files retain their existing notices.
+This public repository identifies the authors, so it is not an anonymous artifact.
+`python scripts/build_supplement.py` builds a separate code archive from an explicit
+allowlist and scans it for known author details; inspect the archive before using it.
+No software license has been selected yet.

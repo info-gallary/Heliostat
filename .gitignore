@@ -18,7 +18,11 @@ tmp/
 logs/
 *.log
 MUJOCO_LOG.TXT
-paper/build/
+# The paper (source, generated tables, style files, PDFs) and its planning
+# documents stay local
+paper/
+docs/*
+!docs/REPRODUCIBILITY.md
 results/before_*/
 results/check_*/
 results/demo/

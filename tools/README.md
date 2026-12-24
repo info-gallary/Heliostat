@@ -14,5 +14,5 @@ Follow that revision's installation instructions in a separate environment. The
 adapter `baselines/tdmpc2_run.py` implements the paper's reward and Gymnasium wrapper
 compatibility; inspect it before comparing to upstream benchmark scores.
 
-Paper builds use Tectonic or a LaTeX installation with the included ICML style.
-Do not publish downloaded executables or virtual environments with the submission.
+The paper is built with Tectonic or another LaTeX installation; its source is kept
+outside this repository. Do not publish downloaded executables or virtual environments.

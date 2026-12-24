@@ -34,13 +34,18 @@ def main():
             if json.loads((work / 'results' / name).read_text()) != json.loads((ROOT / 'results' / name).read_text()):
                 mismatches.append('results/' + name)
         generated = list((work / 'paper').glob('*.tex'))
-        for path in generated:
-            reference = ROOT / 'paper' / path.name
-            if not reference.exists() or path.read_text() != reference.read_text():
-                mismatches.append('paper/' + path.name)
+        # The paper is kept outside the public repository; compare its tables only where it exists.
+        have_paper = (ROOT / 'paper/main.tex').is_file()
+        if have_paper:
+            for path in generated:
+                reference = ROOT / 'paper' / path.name
+                if not reference.exists() or path.read_text() != reference.read_text():
+                    mismatches.append('paper/' + path.name)
         if mismatches:
             raise SystemExit('Recorded outputs differ: ' + ', '.join(mismatches))
-        print(f'PASS: statistics, declared readings, and {len(generated)} LaTeX outputs reproduce exactly. '
+        latex = (f'{len(generated)} LaTeX outputs reproduce exactly' if have_paper else
+                 f'{len(generated)} LaTeX outputs generated but not compared (paper/ is not in this checkout)')
+        print(f'PASS: statistics and declared readings reproduce exactly; {latex}. '
               'Original evidence was not modified.')
 
 
